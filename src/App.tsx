@@ -206,7 +206,7 @@ function App() {
 
               <div className="mt-8 text-center">
                 <p className="text-pink-600 font-medium text-xl animate-fade-in-up" style={{ animationDelay: '3s' }}>
-                  20/10/2025
+                  20/10/2025 made by LUSTIO aka Nguyen Hoang Hiep
                 </p>
               </div>
             </div>
